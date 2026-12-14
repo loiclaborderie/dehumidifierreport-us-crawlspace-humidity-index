@@ -1,0 +1,52 @@
+state,eia_residential_cents_per_kwh,humidity_risk_tier,est_duty_cycle_pct,est_monthly_cost_usd,est_annual_cost_usd
+"Alabama",16.64,"High",55,29.85,358
+"Alaska",28.00,"Moderate",40,36.62,439
+"Arizona",14.92,"Arid",20,9.76,117
+"Arkansas",14.54,"High",55,26.08,313
+"California",30.86,"Arid / Coastal",25,25.23,303
+"Colorado",17.88,"Arid",20,11.69,140
+"Connecticut",27.09,"Moderate",40,35.43,425
+"Delaware",18.89,"High",55,33.89,407
+"Florida",14.74,"High",55,26.44,317
+"Georgia",16.27,"High",55,29.19,350
+"Hawaii",48.31,"High",55,86.67,1040
+"Idaho",14.39,"Arid",20,9.41,113
+"Illinois",19.14,"Moderate",40,25.04,300
+"Indiana",17.05,"Moderate",40,22.30,268
+"Iowa",14.99,"Moderate",40,19.61,235
+"Kansas",15.83,"Moderate",40,20.71,248
+"Kentucky",13.54,"High",55,24.29,291
+"Louisiana",13.33,"High",55,23.91,287
+"Maine",31.29,"Moderate",40,40.93,491
+"Maryland",21.54,"High",55,38.64,464
+"Massachusetts",30.97,"Moderate",40,40.51,486
+"Michigan",23.17,"Moderate",40,30.31,364
+"Minnesota",17.37,"Moderate",40,22.72,273
+"Mississippi",14.47,"High",55,25.96,312
+"Missouri",16.01,"High",55,28.72,345
+"Montana",15.69,"Arid",20,10.26,123
+"Nebraska",13.87,"Moderate",40,18.14,218
+"Nevada",13.25,"Arid",20,8.67,104
+"New Hampshire",29.17,"Moderate",40,38.15,458
+"New Jersey",24.64,"Moderate",40,32.23,387
+"New Mexico",16.96,"Arid",20,11.09,133
+"New York",28.42,"Moderate",40,37.17,446
+"North Carolina",15.41,"High",55,27.65,332
+"North Dakota",14.29,"Moderate",40,18.69,224
+"Ohio",19.09,"Moderate",40,24.97,300
+"Oklahoma",15.22,"High",55,27.30,328
+"Oregon",15.73,"Moderate",40,20.57,247
+"Pennsylvania",22.20,"Moderate",40,29.04,348
+"Rhode Island",29.93,"Moderate",40,39.15,470
+"South Carolina",16.50,"High",55,29.60,355
+"South Dakota",16.31,"Moderate",40,21.33,256
+"Tennessee",13.29,"High",55,23.84,286
+"Texas",15.91,"High",55,28.54,342
+"Utah",13.41,"Arid",20,8.77,105
+"Vermont",24.83,"Moderate",40,32.48,390
+"Virginia",17.74,"High",55,31.83,382
+"Washington",15.00,"Moderate",40,19.62,235
+"West Virginia",16.23,"High",55,29.12,349
+"Wisconsin",19.42,"Moderate",40,25.40,305
+"Wyoming",14.96,"Arid",20,9.78,117
+"U.S. National Avg",18.17,"Moderate",40,23.77,285
