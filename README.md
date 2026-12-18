@@ -1,5 +1,7 @@
 # 50-State U.S. Crawlspace Humidity & Dehumidifier Cost Index (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25367500.svg)](https://doi.org/10.5281/zenodo.25367500)
+
 Open-data CSV dataset modeling monthly and annual crawlspace dehumidifier electricity costs across all 50 U.S. states (plus the U.S. National Average) using official September 2026 EIA residential utility rates and NOAA regional humidity duty-cycle tiers.
 
 - **Full Study & Regional Analysis:** [DehumidifierReport — 50-State Crawlspace Humidity & Dehumidifier Cost Index](https://dehumidifierreport.com/guides/us-state-crawl-space-humidity-cost-index)
@@ -39,4 +41,4 @@ Open-data CSV dataset modeling monthly and annual crawlspace dehumidifier electr
 
 ## Citation
 
-> DehumidifierReport (2026). *50-State Crawlspace Humidity & Dehumidifier Cost Index (Sept 2026 EIA Data)*. https://dehumidifierreport.com/guides/us-state-crawl-space-humidity-cost-index
+> Dehumidifier Report (2026). *50-State Crawlspace Humidity & Dehumidifier Cost Index (Sept 2026 EIA Data)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25367500 — Full study: https://dehumidifierreport.com/guides/us-state-crawl-space-humidity-cost-index
