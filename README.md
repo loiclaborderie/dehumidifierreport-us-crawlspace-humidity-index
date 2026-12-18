@@ -23,7 +23,7 @@ Open-data CSV dataset modeling monthly and annual crawlspace dehumidifier electr
 ## Key Findings (2026)
 
 - **National Cost Range:** `$8.67/month` (`$104/yr` in Nevada) to `$86.67/month` (`$1,040/yr` in Hawaii), with a U.S. national average of **`$23.77/month` (`$285/yr`)**.
-- **Highest Annual Costs:** Hawaii (`$1,040/yr`), Maine (`$491/yr`), Massachusetts (`$486/yr`), Rhode Island (`$470/yr`), and New Hampshire (`$458/yr`).
+- **Highest Annual Costs:** Hawaii (`$1,040/yr`), Maine (`$491/yr`), Massachusetts (`$486/yr`), Rhode Island (`$470/yr`), and Maryland (`$464/yr`, just ahead of New Hampshire at `$458/yr`).
 - **Best Mold-Risk-to-Cost Value (Gulf & Southeast):** Tennessee (`$286/yr`), Louisiana (`$287/yr`), Mississippi (`$312/yr`), Arkansas (`$313/yr`), and Florida (`$317/yr`).
 
 ## File Schema (`us-crawlspace-humidity-cost-index-2026.csv`)
